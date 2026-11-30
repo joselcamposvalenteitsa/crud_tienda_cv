@@ -1,4 +1,4 @@
-dj-database-ur==3.1.2
+dj-database-url==3.1.2
 Django==5.2.18
 reportlab==5.1.0
 gunicorn==23.0.0
