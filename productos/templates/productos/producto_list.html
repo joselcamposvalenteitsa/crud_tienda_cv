@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <div>
+                {% if user.is_authenticated %}
+                <a href="{% url 'logout'%}">Cerrar sesion</a>
+                {% else %}
+                <a href="{% url 'login'%}">Iniciar sesion</a>
+                {% endif %}
+            </div>
+        </header>
+        <div class="container">
+            <h1>Lista Productos</h1>
+            <form method="get">
+                <input type="text" name="q" placeholder="Buscar producto">
+                <button type="submit">Buscar</button>
+            </form>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Fabricante</th>
+                        <th>Fecha de desp</th>
+                        {% if user.is_authenticated %}
+                        <th colspan="2">Opciones</th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for producto in productos %}
+                    <tr>
+                        <td>{{ producto.nombre }} </td>
+                        <td>{{ producto.fabricante }} </td>
+                        <td>{{ producto.fecha_adq }} </td>
+                        {% if user.is_authenticated %}
+                        <td><a href="{% url 'update_producto' producto.pk %}"> Editar </a></td>
+                        <td><a href="{% url 'delete_producto' producto.pk %}"> Eliminar</a></td>
+                        {% endif %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            {% if user.is_authenticated %}
+            <a href="{% url 'create_producto' %}"> Agregar Producto</a>
+            {% endif %}
+            <a href="{% url 'generar_pdf_producto' %}?q={{request.GET.q}}"> Generar PDF</a>
+            
+        </div>
+    </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Productos Tienda</title>
+        </head>
+        <body>
+            <div class="container">
+                <h2>¿Estas seguro de querer eliminar este producto?
+                    {{ producto.nombre}} {{producto.fecha_adq}}
+                </h2>
+                <form method="POST">
+                    {% csrf_token %}
+                    <button type="submit"> Confirmar </button>
+                    <a href="{% url 'producto_list' %}">Cancelar</a>
+                </form>
+            </div>
+        </body>
+</html>
+    
