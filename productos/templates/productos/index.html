@@ -4,8 +4,9 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Arasakas Electronics: Tu sitio para encontrar productos tecnológicos</title>
-        <link rel="stylesheet" href="estilos.css">
-        <link href="boxicons.min.css" rel="stylesheet">
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'estilos.css' %}">
+        <link href="{% static 'boxicons.min.css' %}" rel="stylesheet">
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     </head>
@@ -161,7 +162,7 @@
         <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
         <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-        <script src="script.js"></script>
+        <script src="{% static 'script.js' %}"></script>
         <script>
             AOS.init();
             
