@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Arasakas Electronics: Tu sitio para encontrar productos tecnológicos</title>
+        <link rel="stylesheet" href="estilos.css">
+        <link href="boxicons.min.css" rel="stylesheet">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    </head>
+    <body>
+        <header>
+            <a href="#" class="logo">Arasakas Electronics</a>
+            <div class="menu"> 
+                <a href="#Inicio">Inicio</a>
+                <a href="#Perifericos">Periféricos</a>
+                <a href="#Camaras">Cámaras</a>
+                <a href="#Componentes" class="Componentes">Componentes</a>
+                <a href="#Contacto">Contacto</a>
+            </div>
+            <div class="menu2"> 
+                <a href="#"><i class="bx bxl-instagram-alt"></i></a>
+                <a href="#"><i class="bx bxl-discord-alt"></i></a>
+                <div class="bx bx-menu" id="menu-icon"></div>
+            </div>
+        </header>
+
+        <section class="hero" id="Inicio">
+            <div class="hero-text">
+                <h5 id="typed">Encuentra</h5>
+                <h1>Tus componentes electrónicos</h1>
+                <p>Descubre nuestra variedad de componentes <br> Descubre que se adapta a tus necesidades</p>
+                <a href="#" class="btn">Crea tu cuenta</a>
+            </div>
+        </section>
+
+        <section class="columnas">
+            <div data-aos="zoom-in-up" class="col-content">
+                <div class="row" id="Perifericos">
+                    <div class="row-img">
+                        <img src="img/im3.jpeg" alt="Periféricos"> 
+                    </div>
+                    <h4>Periféricos más buscados</h4>
+                </div>
+         
+                <div class="row" id="Componentes">
+                    <div class="row-img">
+                        <img src="img/im4.jpg" alt="Componentes">
+                    </div>
+                    <h4>Componentes más buscados</h4>
+                </div>
+
+                <div class="row"> 
+                    <div class="row-img">
+                        <img src="img/im5.jpg" alt="Celulares">
+                    </div>
+                    <h4>Mejores Celulares</h4>
+                </div>
+
+                <div class="row" id="Camaras">
+                    <div class="row-img">
+                        <img src="img/im6.jpg" alt="Cámaras">
+                    </div>
+                    <h4>Cámaras de Seguridad</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="aviso">
+            <div class="aviso-img">
+                <img src="img/im7.jpg" alt="Promociones"> 
+            </div>
+            <div class="aviso-text">
+                <h5>Consigue las mejores promociones</h5>
+                <h2>Cotiza los mejores componentes</h2>
+                <p>Explora la variedad de productos que ofrecemos</p>
+                <a href="#" class="btn">Explora</a>
+            </div>
+        </section>
+
+        <section class="contacto" id="Contacto">
+            <h2>Contacto</h2>
+            <p class="contacto-sub">¿Tienes dudas o quieres una cotización? Escríbenos.</p>
+
+            <form id="form-contacto" novalidate>
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                    <span class="error" id="error-nombre"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+                    <span class="error" id="error-correo"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+                    <span class="error" id="error-mensaje"></span>
+                </div>
+
+                <button type="submit" class="btn">Enviar</button>
+                <p id="resultado-form"></p>
+            </form>
+        </section>
+
+        <section>
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide">
+                        <article class="categoria-tienda">
+                            <img class="cat-tiemda-imagen" src="img/im4.jpg" alt="Gráficas">
+                            <div class="categoria-tienda-content">
+                                <h3>Gráficas</h3>
+                                <p>Fabricantes, Distribuidores</p>
+                                <a href="#" class="categoria-tienda-link">Explorar</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="categoria-tienda">
+                            <img class="cat-tiemda-imagen" src="img/imgamd.jpeg" alt="Procesadores">
+                            <div class="categoria-tienda-content">
+                                <h3>Procesadores</h3>
+                                <p>Gamas Alta, Media, Entrada</p>
+                                <a href="#" class="categoria-tienda-link">Explorar</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="categoria-tienda">
+                            <img class="cat-tiemda-imagen" src="img/im5.jpg" alt="Gráficas">
+                            <div class="categoria-tienda-content">
+                                <h3>Celulares</h3>
+                                <p>Marcas, Modelos</p>
+                                <a href="#" class="categoria-tienda-link">Explorar</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+                <!-- If we need scrollbar -->
+                <div class="swiper-scrollbar"></div>
+            </div>
+        </section>
+
+        <!-- Scripts -->
+        <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+        <script>
+            AOS.init();
+            
+            // Inicialización de Swiper
+            const swiper = new Swiper('.swiper', {
+                loop: true,
+                pagination: {
+                    el: '.swiper-pagination',
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                scrollbar: {
+                    el: '.swiper-scrollbar',
+                },
+            });
+        </script>
+    </body>
+</html>

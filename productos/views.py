@@ -110,3 +110,6 @@ def register(request):
 def logout_view(request):
     logout(request)
     return redirect('login')
+
+def index(request):
+    return render(request,"productos/index.html")
